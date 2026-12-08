@@ -19,3 +19,6 @@ https://github.com/ychise0326/claude-resources1/blob/main/sigman.pdf
 
 - cheng
 https://github.com/ychise0326/claude-resources1/blob/main/cheng.pdf
+
+- walters
+https://github.com/ychise0326/claude-resources1/blob/main/Walters.pdf
