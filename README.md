@@ -15,10 +15,10 @@ https://github.com/ychise0326/claude-resources1/blob/main/%E3%83%90%E3%83%B3%E3%
 https://github.com/ychise0326/claude-resources1/blob/main/Response%20of%20South%20Asia%20PM2.5%20pollution%20to%20ammonia%20emission%20changes%20and%20associated%20impacts%20on%20human%20health.pdf
 
 - sigman
-https://github.com/ychise0326/claude-resources1/blob/main/sigman.pdf
+ https://raw.githubusercontent.com/ychise0326/claude-resources1/main/sigman.pdf
 
 - cheng
-https://github.com/ychise0326/claude-resources1/blob/main/cheng.pdf
+ https://raw.githubusercontent.com/ychise0326/claude-resources1/main/cheng.pdf
 
 - walters
-https://github.com/ychise0326/claude-resources1/blob/main/Walters.pdf
+ https://raw.githubusercontent.com/ychise0326/claude-resources1/main/Walters.pdf
